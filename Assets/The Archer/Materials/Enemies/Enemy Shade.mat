@@ -96,9 +96,9 @@ Material:
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _RampMax: {r: 1, g: 1, b: 1, a: 1}
     - _RampMin: {r: 1, g: 1, b: 1, a: 1}
-    - _RimColor: {r: 0.36522907, g: 0.5941629, b: 1, a: 1}
+    - _RimColor: {r: 0.5800, g: 0.8153, b: 1.0000, a: 1}
     - _SColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     - _ShadingHighs: {r: 1, g: 1, b: 1, a: 1}
     - _ShadingLows: {r: 1, g: 1, b: 1, a: 1}
-    - _SpecularColor: {r: 0.22506726, g: 0.5338295, b: 1, a: 0.38039216}
+    - _SpecularColor: {r: 0.5800, g: 0.8188, b: 1.0000, a: 0.38039216}
   m_BuildTextureStacks: []

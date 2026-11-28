@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Enemies Database
   m_EditorClassIdentifier: 
   enemies:
-  - name: Cauldron
+  - name: \u5E03\u4E01\u5495\u565C\u9505
     prefab: {fileID: 446584557187707321, guid: 8be0132bf1279e34fa2a01ef73919aad, type: 3}
     icon: {fileID: 21300000, guid: e31e2b57c448feb4398a4b60cc198e09, type: 3}
     enemyType: 0
@@ -62,7 +62,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Jelly
+  - name: \u679C\u51BB\u5F39\u5F39
     prefab: {fileID: 446584557187707321, guid: d1ec7d25140df2542b214e985d37757a, type: 3}
     icon: {fileID: 21300000, guid: 2b593a765fdd40b4d9e1363b0f24747b, type: 3}
     enemyType: 1
@@ -111,7 +111,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Plant
+  - name: \u85E4\u8513\u82BD\u82BD
     prefab: {fileID: 446584557187707321, guid: 6f798abf39369ac4d922509ea87aa2d6, type: 3}
     icon: {fileID: 21300000, guid: 95b2fc5910488b040a89054c3c46dd03, type: 3}
     enemyType: 2
@@ -160,7 +160,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Wasp
+  - name: \u7CD6\u9488\u8702
     prefab: {fileID: 446584557187707321, guid: 63edb409da45d1847844853d87213186, type: 3}
     icon: {fileID: 21300000, guid: 73e8a28fcbed5d14ab4d5fb4e2baae0f, type: 3}
     enemyType: 3
@@ -209,7 +209,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Eye
+  - name: \u5927\u773C\u8C46\u8C46
     prefab: {fileID: 446584557187707321, guid: b4b2cdb1560a581469667cf398e55825, type: 3}
     icon: {fileID: 21300000, guid: c937c468b400b624280d123d42804961, type: 3}
     enemyType: 4
@@ -258,7 +258,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Slime
+  - name: \u8F6F\u7CD6\u56E2
     prefab: {fileID: 446584557187707321, guid: 51c8d89a945b43c4a816434062b15329, type: 3}
     icon: {fileID: 21300000, guid: 05f378ff9ca9db843a4a433d68edd596, type: 3}
     enemyType: 5
@@ -307,7 +307,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Smaller Slime
+  - name: \u5C0F\u8F6F\u7CD6\u56E2
     prefab: {fileID: 446584557187707321, guid: 97eed333342930a48b96c5a7c692feed, type: 3}
     icon: {fileID: 927218344, guid: 536453615bf1d8a4f95dfe5667611a71, type: 3}
     enemyType: 6
@@ -356,7 +356,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Smallest Slime
+  - name: \u8FF7\u4F60\u8F6F\u7CD6\u56E2
     prefab: {fileID: 446584557187707321, guid: 41a7c6856a63efb4ea45508ca47e4069, type: 3}
     icon: {fileID: 1368760249, guid: 536453615bf1d8a4f95dfe5667611a71, type: 3}
     enemyType: 7
@@ -405,7 +405,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Bomb
+  - name: \u5976\u6CB9\u70B8\u5F39
     prefab: {fileID: 446584557187707321, guid: 6130125ef5610b24d875f971f5a0f452, type: 3}
     icon: {fileID: 21300000, guid: ffaff7503c18e2b4a9aeac496cdacdcd, type: 3}
     enemyType: 8
@@ -454,7 +454,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Pumpkin
+  - name: \u5976\u6CB9\u5357\u74DC
     prefab: {fileID: 446584557187707321, guid: 5c50fd9c9b0b896459564f40484833d7, type: 3}
     icon: {fileID: 21300000, guid: 271f9249c4fb3154f83fd2c8bb56f057, type: 3}
     enemyType: 9
@@ -503,7 +503,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Bat
+  - name: \u68C9\u82B1\u8760
     prefab: {fileID: 446584557187707321, guid: 30cae36b74da2c641a014605e0e48243, type: 3}
     icon: {fileID: 21300000, guid: ad02f219c3f2b314c84fa30a8fccf6a8, type: 3}
     enemyType: 10
@@ -552,7 +552,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Hand
+  - name: \u9ECF\u571F\u5C0F\u624B
     prefab: {fileID: 446584557187707321, guid: 8aee31e58147e02429a8987b0405304a, type: 3}
     icon: {fileID: 21300000, guid: d6f52aba5c7bc124682daa3d14cdc2e7, type: 3}
     enemyType: 11
@@ -601,7 +601,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Mole
+  - name: \u5730\u9F20\u549A\u549A
     prefab: {fileID: 446584557187707321, guid: c0d4ece069958e744bf35834b08cfb0a, type: 3}
     icon: {fileID: 21300000, guid: d6f52aba5c7bc124682daa3d14cdc2e7, type: 3}
     enemyType: 12
@@ -650,7 +650,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Spike
+  - name: \u5C16\u5C16\u523A\u7403
     prefab: {fileID: 446584557187707321, guid: bcf9257da05e9094694f695d9f3362ac, type: 3}
     icon: {fileID: 21300000, guid: d6f52aba5c7bc124682daa3d14cdc2e7, type: 3}
     enemyType: 15
@@ -699,7 +699,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Trap
+  - name: \u9ECF\u9ECF\u5939\u5939
     prefab: {fileID: 446584557187707321, guid: 814dfcc2eaac88f4c877fd9b19816c9d, type: 3}
     icon: {fileID: 21300000, guid: d6f52aba5c7bc124682daa3d14cdc2e7, type: 3}
     enemyType: 13
@@ -748,7 +748,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Candle
+  - name: \u8721\u70DB\u706F\u706F
     prefab: {fileID: 446584557187707321, guid: 425517735954fb048b9dcac694dcd713, type: 3}
     icon: {fileID: 21300000, guid: d6f52aba5c7bc124682daa3d14cdc2e7, type: 3}
     enemyType: 14
@@ -797,7 +797,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 2
       selectedZoneId: 0
-  - name: Queen Wasp
+  - name: \u8702\u540E\u7CD6\u7CD6
     prefab: {fileID: 446584557187707321, guid: a8d5e8e04a81cf64198e8baf807bc6e9, type: 3}
     icon: {fileID: 21300000, guid: 2eff4521ecaf02b45b1e34864bc7e56b, type: 3}
     enemyType: 100
@@ -825,7 +825,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 100
       selectedZoneId: 0
-  - name: Mighty Cactus
+  - name: \u4ED9\u4EBA\u638C\u58A9\u58A9
     prefab: {fileID: 2981994498690380285, guid: 385cd8a0107d0614888c6947b82fe78b, type: 3}
     icon: {fileID: 21300000, guid: 5ddde231d7071d44a8bdf4ab7c702e45, type: 3}
     enemyType: 101
@@ -853,7 +853,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 100
       selectedZoneId: 0
-  - name: Cursed Totem
+  - name: \u7CD6\u971C\u56FE\u817E
     prefab: {fileID: 446584557187707321, guid: c7a78230581b266448a85b11142bf10a, type: 3}
     icon: {fileID: 21300000, guid: 5a210609568c15142856a1f7f013d965, type: 3}
     enemyType: 102
@@ -881,7 +881,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 100
       selectedZoneId: 0
-  - name: Ice Slime
+  - name: \u51B0\u6C99\u8F6F\u7CD6\u56E2
     prefab: {fileID: 446584557187707321, guid: fbb7e0c0d11c1d74c939f42597b58e31, type: 3}
     icon: {fileID: 21300000, guid: d6f52aba5c7bc124682daa3d14cdc2e7, type: 3}
     enemyType: 103
@@ -909,7 +909,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 100
       selectedZoneId: 0
-  - name: Mysterious Mask
+  - name: \u9762\u5177\u53FD\u53FD
     prefab: {fileID: 2301113974221449785, guid: 85531ce98431f454a83be2e4188664f3, type: 3}
     icon: {fileID: 21300000, guid: d6f52aba5c7bc124682daa3d14cdc2e7, type: 3}
     enemyType: 104
@@ -937,7 +937,7 @@ MonoBehaviour:
           propertyType: 0
         chance: 100
       selectedZoneId: 0
-  - name: Ancient Golem
+  - name: \u9ECF\u571F\u5DE8\u50CF
     prefab: {fileID: 2301113974221449785, guid: 7d9f990dbfab9634e9dd514e68725704, type: 3}
     icon: {fileID: 21300000, guid: d6f52aba5c7bc124682daa3d14cdc2e7, type: 3}
     enemyType: 105

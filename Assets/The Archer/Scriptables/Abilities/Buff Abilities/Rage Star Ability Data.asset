@@ -17,8 +17,8 @@ MonoBehaviour:
   rarity: 0
   isRepeatedAbiltiy: 0
   isEndgameAbility: 0
-  title: "\u72C2\u6012\u4E4B\u661F"
-  description: "\u62FE\u53D6\u72C2\u6012\u4E4B\u661F\u53EF\u63D0\u5347\u653B\u901F\u4E0E\u66B4\u51FB\u7387"
+  title: "\u9F13\u6C14\u4E4B\u661F"
+  description: "\u62FE\u53D6\u9F13\u6C14\u4E4B\u661F\u53EF\u63D0\u5347\u653B\u901F\u4E0E\u66B4\u51FB\u7387"
   icon: {fileID: 21300000, guid: a6945e2275b7c104195481338f12b786, type: 3}
   prefab: {fileID: 3964917297981292274, guid: d66c87edf4a54f945800f8ac997112e7, type: 3}
   levels:

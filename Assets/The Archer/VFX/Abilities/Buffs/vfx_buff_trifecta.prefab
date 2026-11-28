@@ -14858,7 +14858,7 @@ ParticleSystem:
     startColor:
       serializedVersion: 2
       minMaxState: 0
-      minColor: {r: 1, g: 0.4042755, b: 0.17115897, a: 1}
+      minColor: {r: 1.0000, g: 0.7678, b: 0.5400, a: 1}
       maxColor: {r: 1, g: 1, b: 1, a: 1}
       maxGradient:
         serializedVersion: 2

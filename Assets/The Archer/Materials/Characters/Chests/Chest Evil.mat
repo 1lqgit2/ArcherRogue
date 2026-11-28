@@ -96,7 +96,7 @@ Material:
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _RampMax: {r: 1, g: 1, b: 1, a: 1}
     - _RampMin: {r: 1, g: 1, b: 1, a: 1}
-    - _RimColor: {r: 0.73045814, g: 0.12464642, b: 0, a: 1}
+    - _RimColor: {r: 0.7934, g: 0.5374, b: 0.4760, a: 1}
     - _SColor: {r: 0.8, g: 0.8, b: 0.8, a: 1}
     - _ShadingHighs: {r: 1, g: 1, b: 1, a: 1}
     - _ShadingLows: {r: 1, g: 1, b: 1, a: 1}

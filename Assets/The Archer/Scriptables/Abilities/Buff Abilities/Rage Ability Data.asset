@@ -16,7 +16,7 @@ MonoBehaviour:
   rarity: 1
   isRepeatedAbiltiy: 0
   isEndgameAbility: 0
-  title: "\u72C2\u6012"
+  title: "\u9F13\u6C14"
   description: "\u751F\u547D\u4F4E\u4E8E 50% \u65F6\u63D0\u5347\u653B\u901F\u4E0E\u653B\u51FB\u529B"
   icon: {fileID: 21300000, guid: 57b616bf91090414e8cd433cbe04863c, type: 3}
   prefab: {fileID: 6710058739028646364, guid: 4f7adb1c72aa6824fa6e37f4a771705d, type: 3}

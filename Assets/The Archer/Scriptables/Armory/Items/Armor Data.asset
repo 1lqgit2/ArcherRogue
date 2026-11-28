@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   guid: fbbf6a0246540094cbcf9c70c1f5f29e
   itemType: 1
-  itemName: "\u575A\u56FA\u62A4\u7532"
+  itemName: "\u871C\u7CD6\u62A4\u7532"
   icon: {fileID: 21300000, guid: 14bcafbb55f91094ca7cbb53ff5a6561, type: 3}
   isDefaultItem: 0
   isUnlockedByDefault: 1

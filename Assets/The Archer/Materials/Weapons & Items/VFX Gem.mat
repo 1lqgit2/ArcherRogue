@@ -110,11 +110,11 @@ Material:
     - _ZWrite: 0
     m_Colors:
     - _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
-    - _Color: {r: 0.21428567, g: 0.6037844, b: 1, a: 1}
-    - _EmissionColor: {r: 0, g: 0.25732136, b: 1, a: 1}
+    - _Color: {r: 0.5800, g: 0.8278, b: 1.0000, a: 1}
+    - _EmissionColor: {r: 0.5800, g: 0.8058, b: 1.0000, a: 1}
     - _RampMax: {r: 1, g: 1, b: 1, a: 1}
     - _RampMin: {r: 1, g: 1, b: 1, a: 1}
-    - _RimColor: {r: 0.2102316, g: 0.54739934, b: 0.81671154, a: 1}
+    - _RimColor: {r: 0.4891, g: 0.7027, b: 0.8432, a: 1}
     - _ShadingHighs: {r: 0.46274507, g: 0.8495192, b: 1, a: 1}
     - _ShadingLows: {r: 1, g: 1, b: 1, a: 1}
     - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}

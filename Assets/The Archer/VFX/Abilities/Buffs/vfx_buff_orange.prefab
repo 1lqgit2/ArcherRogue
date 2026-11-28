@@ -223,7 +223,7 @@ ParticleSystem:
       serializedVersion: 2
       minMaxState: 0
       minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 0.5970191, b: 0.2196765, a: 1}
+      maxColor: {r: 1.0000, g: 0.7911, b: 0.5400, a: 1}
       maxGradient:
         serializedVersion: 2
         key0: {r: 1, g: 1, b: 1, a: 1}
@@ -5111,7 +5111,7 @@ ParticleSystem:
       serializedVersion: 2
       minMaxState: 0
       minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 0.5008831, b: 0.2951482, a: 1}
+      maxColor: {r: 1.0000, g: 0.7691, b: 0.5400, a: 1}
       maxGradient:
         serializedVersion: 2
         key0: {r: 1, g: 1, b: 1, a: 1}
@@ -14840,8 +14840,8 @@ ParticleSystem:
     startColor:
       serializedVersion: 2
       minMaxState: 2
-      minColor: {r: 1, g: 0.4042755, b: 0.17115897, a: 1}
-      maxColor: {r: 1, g: 0.6040542, b: 0.24663067, a: 1}
+      minColor: {r: 1.0000, g: 0.7678, b: 0.5400, a: 1}
+      maxColor: {r: 1.0000, g: 0.7901, b: 0.5400, a: 1}
       maxGradient:
         serializedVersion: 2
         key0: {r: 1, g: 1, b: 1, a: 1}

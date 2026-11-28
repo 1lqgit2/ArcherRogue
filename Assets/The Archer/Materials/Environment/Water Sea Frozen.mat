@@ -108,7 +108,7 @@ Material:
     - _Color: {r: 0.9043126, g: 1, b: 0.96606755, a: 1}
     - _ColorAddSubDiff: {r: -1, g: 0, b: 0, a: 0}
     - _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
-    - _RimColor: {r: 0.68328834, g: 1, b: 0.9986344, a: 1}
+    - _RimColor: {r: 0.6833, g: 0.9756, b: 1.0000, a: 1}
     - _ScrollingVelocity: {r: 0, g: 0, b: 0, a: 0}
     - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
     - _Velocity: {r: 0, g: 1, b: 0, a: 0}

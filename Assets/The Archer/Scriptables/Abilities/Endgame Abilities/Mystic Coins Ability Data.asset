@@ -17,7 +17,7 @@ MonoBehaviour:
   rarity: 2
   isRepeatedAbiltiy: 1
   isEndgameAbility: 1
-  title: "\u795E\u79D8\u91D1\u5E01"
+  title: "\u661F\u8F89\u91D1\u5E01"
   description: "\u83B7\u5F97\u8F83\u591A\u91D1\u5E01"
   icon: {fileID: 21300000, guid: f2f8c0f5223182b40a4c4484d0793e8b, type: 3}
   prefab: {fileID: 8939368275750760295, guid: 47c6829846c5b5b49bb5b2b43b46d143, type: 3}

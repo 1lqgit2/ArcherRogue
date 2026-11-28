@@ -90,7 +90,7 @@ Material:
     - _UVSec: 0
     - _ZWrite: 1
     m_Colors:
-    - _Color: {r: 0, g: 0.58582044, b: 1, a: 1}
+    - _Color: {r: 0.5800, g: 0.8361, b: 1.0000, a: 1}
     - _EmissionColor: {r: 0, g: 0.2921941, b: 3.031433, a: 1}
     - _RimColor: {r: 1, g: 1, b: 1, a: 0.44705883}
     - _ShadingHighs: {r: 1, g: 1, b: 1, a: 1}

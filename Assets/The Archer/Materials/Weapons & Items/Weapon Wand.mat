@@ -94,5 +94,5 @@ Material:
     - _RimColor: {r: 1, g: 1, b: 1, a: 0.21960784}
     - _ShadingHighs: {r: 1, g: 1, b: 1, a: 1}
     - _ShadingLows: {r: 0.89757407, g: 0.89757407, b: 0.89757407, a: 1}
-    - _SpecularColor: {r: 0.51078165, g: 0.8165431, b: 1, a: 0.61960787}
+    - _SpecularColor: {r: 0.5800, g: 0.8398, b: 1.0000, a: 0.61960787}
   m_BuildTextureStacks: []

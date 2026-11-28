@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Hero Data 001
   m_EditorClassIdentifier: 
   guid: 2e9d303330860cc49b302ce693b4142e
-  heroName: "\u5F13\u624B"
+  heroName: "\u634F\u634F\u5F13\u624B"
   icon: {fileID: 21300000, guid: 356a4178cd5bde442aba9e397ec884e6, type: 3}
   prefab: {fileID: 7506892982150187424, guid: 260175ef135d6c344bbd2236aa476397, type: 3}
   isDefaultHero: 1

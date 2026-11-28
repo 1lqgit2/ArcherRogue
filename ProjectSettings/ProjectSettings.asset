@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: "\u7FFB\u8D8A\u91CD\u91CD\u96BE\u5173\u79D8\u5883"
+  productName: "\u4E50\u634F\u4F11\u95F2\u95EF\u5173"
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
