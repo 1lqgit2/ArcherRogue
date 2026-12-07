@@ -450,7 +450,7 @@ MonoBehaviour:
   contentGraphics:
   - {fileID: 5779608582253710636}
   - {fileID: 7624315986151458082}
-  selectedContentColor: {r: 0.98823535, g: 0.9686275, b: 0.9176471, a: 1}
+  selectedContentColor: {r: 0.93, g: 0.80, b: 0.55, a: 1}
   deselectedContentColor: {r: 0.3647059, g: 0.42352945, b: 0.77647066, a: 1}
 --- !u!114 &6217759503755877524
 MonoBehaviour:
@@ -1082,7 +1082,7 @@ MonoBehaviour:
   contentGraphics:
   - {fileID: 6819619137353401319}
   - {fileID: 7358198439357989684}
-  selectedContentColor: {r: 0.98823535, g: 0.9686275, b: 0.9176471, a: 1}
+  selectedContentColor: {r: 0.93, g: 0.80, b: 0.55, a: 1}
   deselectedContentColor: {r: 0.3647059, g: 0.42352945, b: 0.77647066, a: 1}
 --- !u!114 &8230412169029043902
 MonoBehaviour:

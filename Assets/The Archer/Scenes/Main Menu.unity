@@ -15,14 +15,14 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 9
   m_Fog: 0
-  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogColor: {r: 0.055, g: 0.045, b: 0.14, a: 1}
   m_FogMode: 3
   m_FogDensity: 0.01
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
-  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
-  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientSkyColor: {r: 0.11, g: 0.09, b: 0.26, a: 1}
+  m_AmbientEquatorColor: {r: 0.07, g: 0.055, b: 0.17, a: 1}
+  m_AmbientGroundColor: {r: 0.03, g: 0.022, b: 0.08, a: 1}
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
@@ -1193,7 +1193,7 @@ PrefabInstance:
     - target: {fileID: 2355152399712804049, guid: 45c5541ea8cbd194f8138524693fa094, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: dd3db20c770d5e440944a9710d76fe09, type: 3}
+      objectReference: {fileID: 21300000, guid: 6c4141d1d8656e3429367d1dcf75e726, type: 3}
     - target: {fileID: 8793823573447025109, guid: 45c5541ea8cbd194f8138524693fa094, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1471,7 +1471,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0.9704098, b: 0.51886785, a: 1}
+  m_Color: {r: 0.5176471, g: 0.5840063, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1541,11 +1541,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   adPlatformType: 0
-  AppId: ttcf6eb9d3511062bf02
+  AppId: tt6533138efb40eb7207
   videoAdIdList:
-  - dfc3lj96kgp4482hh1
+  - d4nai20bpe84qdqs05
   interAdIdList:
-  - 2qvqw5b5e7ll2bih3b
+  - 6nno0j9795pdq894l0
 --- !u!114 &991000010
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2028,7 +2028,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_BackGroundColor: {r: 0.027, g: 0.039, b: 0.106, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0

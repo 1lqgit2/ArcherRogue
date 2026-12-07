@@ -92,12 +92,12 @@ Material:
     - _UVSec: 0
     - _ZWrite: 1
     m_Colors:
-    - _Color: {r: 0.4889, g: 0.9054, b: 0.8082, a: 1}
+    - _Color: {r: 0.489, g: 0.905, b: 0.808, a: 1}
     - _EmissionColor: {r: 0.0000, g: 0.0000, b: 0.0000, a: 1}
-    - _RampMax: {r: 1, g: 1, b: 1, a: 1}
-    - _RampMin: {r: 1, g: 1, b: 1, a: 1}
-    - _RimColor: {r: 0.5400, g: 1.0000, b: 0.8927, a: 1}
-    - _ShadingHighs: {r: 1, g: 1, b: 1, a: 1}
-    - _ShadingLows: {r: 1, g: 1, b: 1, a: 1}
-    - _SpecularColor: {r: 0.6348, g: 1.0000, b: 0.9148, a: 0.6509804}
+    - _RampMax: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _RampMin: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _RimColor: {r: 0.540, g: 1.000, b: 0.893, a: 1}
+    - _ShadingHighs: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _ShadingLows: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _SpecularColor: {r: 0.635, g: 1.000, b: 0.915, a: 0.6509804}
   m_BuildTextureStacks: []

@@ -71,12 +71,12 @@ Material:
     - _SrcBlend: 5
     - _ZWrite: 0
     m_Colors:
-    - _BaseColor: {r: 1.2311444, g: 1.2311444, b: 1.2311444, a: 0.34509805}
+    - _BaseColor: {r: 1.231, g: 1.231, b: 1.231, a: 0.34509805}
     - _CameraFadeParams: {r: 0, g: Infinity, b: 0, a: 0}
-    - _Color: {r: 1.2311444, g: 1.2311444, b: 1.2311444, a: 0.34509805}
-    - _ColorAddSubDiff: {r: 1, g: 0, b: 0, a: 0}
+    - _Color: {r: 1.231, g: 1.231, b: 1.231, a: 0.34509805}
+    - _ColorAddSubDiff: {r: 1.000, g: 0.000, b: 0.000, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _RimColor: {r: 1, g: 1, b: 1, a: 1}
-    - _ScrollingVelocity: {r: 0.2, g: 0.8, b: 0, a: 0}
+    - _RimColor: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _ScrollingVelocity: {r: 0.200, g: 0.800, b: 0.000, a: 0}
     - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []

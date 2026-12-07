@@ -85,10 +85,10 @@ Material:
     - _UVSec: 0
     - _ZWrite: 1
     m_Colors:
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1.000, g: 1.000, b: 1.000, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _RectPosition: {r: -5492.5283, g: -2064.755, b: -1149.6448, a: 0}
-    - _RectSize: {r: 500, g: 777.7781, b: 0, a: 0}
-    - _UVRemap: {r: 0, g: 0.5, b: 0, a: 0.5}
-    - _Velocity: {r: 0, g: 1, b: 0, a: 0}
+    - _RectSize: {r: 500.000, g: 777.778, b: 0.000, a: 0}
+    - _UVRemap: {r: 0.000, g: 0.500, b: 0.000, a: 0.5}
+    - _Velocity: {r: 0.000, g: 1.000, b: 0.000, a: 0}
   m_BuildTextureStacks: []

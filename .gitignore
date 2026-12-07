@@ -52,3 +52,11 @@ desktop.ini
 # ── 崩溃日志 ──
 sysinfo.txt
 crashlytics-build.properties
+
+# ── WebGL / 小游戏构建产物（本地生成） ──
+/webgl/
+/BuildSizeReport.txt
+
+# ── 本地调研与临时素材目录 ──
+/_survey/
+/_art_wasteland/

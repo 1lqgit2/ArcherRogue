@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   tag: 0
   wasmResourceUrl: http://
-  OutputDir: D:\unitystudy\project\ArcherRogue\tt-minigame
+  OutputDir: D:\Unity\project\ArcherRogue\ArcherRogue
   useByteAudioAPI: 0
   wasmMemorySize: 128
   isWebGL2: 0
@@ -52,15 +52,15 @@ MonoBehaviour:
   NativeWhiteListRegex:
   - com.bytedance.starksdk
   - _Backup~
-  _appId: ttcf6eb9d3511062bf02
+  _appId: tt6533138efb40eb7207
   version: 
   autoVersion: 0
-  _webglPackagePath: D:\unitystudy\project\ArcherRogue\tt-minigame\tt-minigame
+  _webglPackagePath: D:\Unity\project\ArcherRogue\ArcherRogue\tt-minigame
   _orientation: 0
   _iOSPerformancePlus: 0
   _menuButtonStyle: 0
   _publishType: 0
   publishDesc: 
-  idePath: "D:/TikTok_Developer/@bytedminiprogram-ide/\u6296\u97F3\u5F00\u53D1\u8005\u5DE5\u5177.exe"
+  idePath: "D:/dykfz/@bytedminiprogram-ide/\u6296\u97F3\u5F00\u53D1\u8005\u5DE5\u5177.exe"
   isConvert: 0
   isOldBuildFormat: 0

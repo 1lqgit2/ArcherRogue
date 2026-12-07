@@ -133,20 +133,20 @@ Material:
     - _WindQuality: 0
     - _ZWrite: 1
     m_Colors:
-    - _CameraFadeParams: {r: 1, g: 1, b: 0, a: 0}
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _CameraFadeParams: {r: 1.000, g: 1.000, b: 0.000, a: 0}
+    - _Color: {r: 1.000, g: 1.000, b: 1.000, a: 1}
     - _ColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
-    - _EmisColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 0}
+    - _EmisColor: {r: 0.200, g: 0.200, b: 0.200, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _Flip: {r: 1, g: 1, b: 1, a: 1}
-    - _HueVariation: {r: 1, g: 1, b: 1, a: 1}
-    - _HueVariationColor: {r: 1.0000, g: 0.8029, b: 0.5600, a: 0.1}
-    - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
-    - _RimColor: {r: 1, g: 1, b: 1, a: 1}
-    - _ShadingHighs: {r: 1, g: 1, b: 1, a: 1}
-    - _ShadingLows: {r: 0.99999994, g: 0.99999994, b: 0.99999994, a: 1}
+    - _Flip: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _HueVariation: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _HueVariationColor: {r: 1.000, g: 0.803, b: 0.560, a: 0.1}
+    - _RendererColor: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _RimColor: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _ShadingHighs: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _ShadingLows: {r: 1.000, g: 1.000, b: 1.000, a: 1}
     - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
-    - _SpecularColor: {r: 0.9, g: 0.9, b: 0.9, a: 1}
-    - _SubsurfaceColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Velocity: {r: 1, g: 0, b: 0, a: 0}
+    - _SpecularColor: {r: 0.900, g: 0.900, b: 0.900, a: 1}
+    - _SubsurfaceColor: {r: 1.000, g: 1.000, b: 1.000, a: 1}
+    - _Velocity: {r: 1.000, g: 0.000, b: 0.000, a: 0}
   m_BuildTextureStacks: []
